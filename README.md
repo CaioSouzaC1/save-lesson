@@ -7,7 +7,7 @@ Tracker de progresso de aulas da Rocketseat para equipes com conta compartilhada
 ### Com Docker (recomendado)
 
 ```bash
-docker compose up --build
+docker compose up --build -d
 ```
 
 Acesse: [http://localhost:31337](http://localhost:31337)
